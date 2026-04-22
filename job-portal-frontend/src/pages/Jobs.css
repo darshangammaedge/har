@@ -1,0 +1,18 @@
+.jobs-container {
+  padding: 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.jobs-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+.jobs-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
